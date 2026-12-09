@@ -1,0 +1,13 @@
+---
+title: "Lab Members"
+---
+
+::: {.member-grid}
+::: {.member-card}
+![](images/Suzuki_Dante_u1506703.jpg){.member-photo}
+
+### Dante Suzuki
+
+<p class="member-role">Research Assistant</p>
+:::
+:::

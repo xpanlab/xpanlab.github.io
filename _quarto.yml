@@ -3,6 +3,7 @@ project:
   output-dir: docs
   render:
     - index.qmd
+    - lab-members.qmd
     - research.qmd
     - publications.qmd
     - join.qmd
@@ -31,6 +32,8 @@ website:
         text: Research
       - href: publications.qmd
         text: Publications
+      - href: lab-members.qmd
+        text: Lab Members
       - href: join.qmd
         text: Join Us
   page-footer:

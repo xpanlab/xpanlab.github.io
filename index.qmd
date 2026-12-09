@@ -36,8 +36,8 @@ I am actively looking for talented students and postdocs as founding members of 
 ## News
 
 ::: {.news-panel tabindex="0" role="region" aria-label="Lab news"}
-
-- [**Nov 2026**]{.news-date} [Xiaoxi got accepted by the Vice President’s Clinical and Translational (VPCAT) Research Scholars Program.]{.news-text}
+- [**Dec 2026**]{.news-date} [**Dante Suzuki** joined the lab as a Research Assistant. Welcome Dante!]{.news-text}
+- [**Nov 2026**]{.news-date} [Xiaoxi got accepted by the **Vice President’s Clinical and Translational (VPCAT)** Research Scholars Program.]{.news-text}
 - [**Oct 2026**]{.news-date} [Our paper was accepted in principle by *Nature Communications*. Congrats to Yasin and the team!]{.news-text}
 - [**Oct 2026**]{.news-date} [Xiaoxi was recognized as **Top Reviewer** by NeurIPS 2026.]{.news-text}
 - [**Sep 2026**]{.news-date} [One co-authored paper was accepted by *Cancer Research*. Congrats to Caner and the team!]{.news-text}

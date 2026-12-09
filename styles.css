@@ -86,6 +86,12 @@ p { margin-bottom: 1.1rem; }
 .banner-bottom img { object-position: center bottom; }
 .intro-grid { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 3rem; }
 .profile-photo { width: 180px; height: auto; border: 1px solid var(--line); }
+.member-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 300px)); gap: 2rem; margin-top: 2rem; }
+.member-photo { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.member-card h3 { margin: 1.15rem 1.25rem .15rem; }
+.member-card p { margin: 0 1.25rem 1.15rem; }
+.member-card p.member-role { color: var(--muted); font-size: .92rem; margin-bottom: .75rem; }
+.member-card p:last-child { margin-bottom: 1.35rem; }
 .profile p { font-size: .94rem; color: var(--muted); }
 .profile h3 { margin-top: 1.2rem; }
 .profile p.name-pronunciation { font-size: .8rem; font-weight: 400; margin-top: -.35rem; margin-bottom: .65rem; }
@@ -146,6 +152,7 @@ footer.footer { margin-top: 0; padding-top: 0; }
  .intro-grid { grid-template-columns: 1fr; gap: 1.8rem; }
  .application-options { grid-template-columns: 1fr; }
  .profile-photo { width: 150px; }
+ .member-grid { grid-template-columns: minmax(0, 1fr); }
  .navbar { padding: 1rem 1.2rem 0; }
  .navbar .navbar-brand-container { width: 100%; margin: .75rem 0 0 !important; }
  .navbar .navbar-title { text-align: center; }
